@@ -1,0 +1,30 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MIT"
+issueTrackerURL = "https://github.com/Yucareux/Tellus/issues"
+
+[[mods]]
+modId = "marketstalls"
+version = "${version}"
+displayName = "Market Stalls"
+authors = "Yucareux"
+description = '''
+A single placeable Market Stall block. Right-click to open the trade screen — no
+villager required. Pays in emeralds (premium), diamonds (2x emerald cost), or oak/spruce
+logs (8x emerald cost). Trades cover the full vanilla + Create + Farmer's Delight +
+Immersive Engineering + TFMG resource catalog.
+'''
+
+[[dependencies.marketstalls]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.marketstalls]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,1.22)"
+ordering = "NONE"
+side = "BOTH"

@@ -1,0 +1,8 @@
+{
+  "parent": "block/orientable",
+  "textures": {
+    "top": "marketstalls:block/market_stall_top",
+    "front": "marketstalls:block/market_stall_front",
+    "side": "marketstalls:block/market_stall_side"
+  }
+}

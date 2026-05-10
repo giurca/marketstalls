@@ -1,0 +1,5 @@
+{
+  "block.marketstalls.market_stall": "Market Stall",
+  "entity.minecraft.villager.marketstalls.market_stall": "Market Stall Merchant",
+  "itemGroup.marketstalls.main": "Market Stalls"
+}
